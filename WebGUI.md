@@ -1,0 +1,1 @@
+You can use the web browser to access nVentory.  If you've followed the directions for installation with Nginx, the url can be access via http://yourservername, otherwise if you're only running nVentory and mongrel_rails, you can access it via http://yourservername:8080 (or whichever custom port you chose to start it up with)
